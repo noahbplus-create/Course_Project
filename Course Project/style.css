@@ -1,0 +1,183 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Archivo", sans-serif;
+}
+
+html {
+  background-color: rgb(130, 138, 83);
+    
+}
+
+
+
+/* Title */
+
+header { 
+  width: 100%;
+  background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),
+  url('Game_banner.jpg');
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  color: #ffffff;
+  padding: 100px;
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+header h1 {
+  font-size: 50px;
+}
+
+.title {
+  animation: slideUp  1.8s ease 1;
+}
+
+@keyframes move {
+  from { background-position: 0 0; }
+  to { background-position: -256px 0; }
+}
+
+#pacman {
+  width: 85px;  
+  height: 64px;
+  background-image: url(Pacman.png);
+  background-size: 256px 64px;
+  animation: move 0.5s steps(3) infinite;
+}
+
+
+/* Navbar */
+ul {
+  list-style-type: none;
+  overflow: hidden;
+  background-color: black;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+
+.home {
+  background-color: #000000;
+  color: white;
+  margin: auto;
+  text-align: center;
+}
+
+
+div#homerow1 {
+  background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),
+  url('Nintendo_banner.png');
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  padding: 100px;
+  color: white;
+}
+
+#row1 {
+  padding-top: 10px;
+}
+
+
+
+div#homerow2 {
+  background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),
+  url('Sony_banner.png');
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  padding: 100px;
+  color: white;
+  padding: 100px;
+}
+
+div#homerow3 {
+  background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),
+  url('Xbox_banner.jpg');
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  padding: 100px;
+  color: white;
+  padding: 100px;
+}
+
+/* About Page */
+#about {
+  background: rgb(163, 163, 163);
+  margin: auto;
+  text-align: center;
+  padding: 100px;
+}
+
+/* Media Page */
+#media {
+  background: rgb(97, 111, 172);
+  margin: auto;
+  text-align: center;
+  padding: 100px;
+}
+
+
+/* Buttons */
+.button {
+  background-color: #000000;
+  border: none;
+  color: white;
+  padding: 10px 24px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+@keyframes Pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+.button:hover{
+  background-color: #ffffff;
+  color: #000000;
+  animation: Pulse 3.3s ease infinite;
+}
+
+
+
+#icon {
+  width: 10%;
+  height: 10%;
+}
+
+
+/* Copyright */
+footer {
+  padding:  20px;
+  background: #000000;
+  text-align: left;
+  color: white;
+}

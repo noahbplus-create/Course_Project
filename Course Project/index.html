@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+    Course Project
+
+    Noah Bracken
+    12/1/2026
+    
+    Home.html
+    -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hi-Score</title>
+    <link href="style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+ <!--Header/Banner-->
+ <header>
+    <div id="pacman"></div>
+    <h1 class="title">Hi-Score</h1>
+    <p class="title">Welcome</p>
+ </header>
+
+ <!--Music-->
+    <audio id="Audio" autoplay loop>
+         <source src="Games~Manuals.ogg" type="audio/ogg" />
+        <source src="Games~Manuals.mp3" type="audio/mpeg" />
+         Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        const audio = document.getElementById("Audio");
+        audio.volume = 0.2;
+    </script>
+
+ <!--Nav_section-->
+ <nav class="navbar">
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#media">Media</a></li>
+    </ul>
+ </nav>
+
+ <!--Home_page-->
+    <section class="home">
+            <!--Nintendo-->
+            <div id="homerow1">
+                    <img src="mario.png" alt="Mario_icon" id="icon"/>
+                    <h3>Nintendo</h3>
+                    <p> Nintendo (Founded: 1889) is a Japanese company located in Kyoto.<br 
+                    /> On June 5, 2025, Nintendo has released the Nintendo Switch 2, the successor of the original Nintendo Switch (2017). <br 
+                    /> <br 
+                    /> </p>
+
+                    <div id="row1">
+                        <h4>Franchises</h4>
+                    </div>
+                    <a class="button">Mario</a>
+                    <a  class="button">Zelda</a>
+                    <a  class="button">Pokemon</a>
+                    <a  class="button">Kirby</a>
+                    <a  class="button">Metroid</a>
+            </div>
+            
+            <!--Sony-->
+            <div id="homerow2">
+                    <img src="sony.png" alt="Sony_icon" id="icon"/>
+                    <h3>Sony</h3>
+                    <p> PlayStation (Founded: 1994) is a video game brand owned by Sony located in Tokyo. <br 
+                    /> On November 12, 2020, Sony has released the PlayStation 5, the successor of the PlayStation 4 (2013). <br 
+                    /> <br 
+                    /></p>
+
+                    <div id="row1">
+                        <h4>Franchises</h4>
+                    </div>
+                    <a  class="button">Ratchet & Clank</a>
+                    <a  class="button">God of War</a>
+                    <a  class="button">LittleBigPlanet</a>
+                    <a  class="button">Uncharted </a>
+                    <a  class="button">Ape Escape</a>
+            </div>
+            
+            <!--Microsoft-->
+            <div id="homerow3">
+                    <img src="xbox.png" alt="Xbox_icon" id="icon"/>
+                    <h3>Microsoft</h3>
+                    <p> Xbox (Founded: 2001) is a video game brand owned by Microsoft located in The United States. <br 
+                    /> On November 10, 2020, Microsoft has released the Xbox Series X/S, the successor of the Xbox One (2013). <br 
+                    /> <br 
+                    /> </p>
+
+                    <div id="row1">
+                        <h4>Franchises</h4>
+                    </div>
+                    <a  class="button">Halo</a>
+                    <a  class="button">Gears</a>
+                    <a  class="button">Fable</a>
+                    <a  class="button">Killer Instinct</a>
+                    <a  class="button">Banjo-Kazooie</a>
+
+            </div>
+    </section>
+  
+ <!--About_page-->       
+    <section id="about">
+        <h2>About me</h2>
+        <img src="Profile.png" alt="profile" width="100" height="100">
+        <p>(Noah Bracken)<p>
+        <p>Hi, my name is Noah bracken and I love playing video games.<br 
+            /> <br 
+            /> <br 
+            /></p>
+    </section>
+
+ <!--Media_page-->
+    <section id="media">
+        <h2>Media</h2>
+        <video poster="Kirby_Poster.jpg" controls>
+            <source src="Kirby_Trailer.mp4" type="video/mp4"/>
+            <source src="Kirby_Trailer.webm" type="vide/webm"/>
+            <p><em>To play this video clip, your browser needs to support HTML5</em></p>
+         </video>
+         <h3>Kirby and the World Beyond Trailer #2 (Nintendo Switch 2)</h3>
+    </section>
+
+
+
+<!--Copyright-->
+ <footer>
+    <p>&copy; 2026 Hi-Score </p>
+ </footer>
+</body>
+</html>
